@@ -2,15 +2,13 @@
 
 I'm JustUnGarsRandom, student at 42 Le Havre, who's starting to learn about DevOps.
 <br>
-I've already done Kubernetes, Argo-CD, Gitlab, Dockerfile and docker-compose, but I'm willing to do more !
+I've already done Kubernetes, Argo-CD, Gitlab, Dockerfile, docker-compose and Ansible, but I'm willing to do more !
 <br><br>
 All my 42 Projects and Finished Personnal Projects are Open Sources (even if sometimes the code quality is from a learn based project) but I hope it can help.
 <br>
-In other technos, I can dev with C, C++, Python, a bit of Ruby and TypeScript.
+In other technos, I can dev with C, C++, Python, Golang, Rust, a bit of Ruby and TypeScript.
 <br>
 Also I'm familiar with Godot on gdscript and Grafana for monitoring.
-<br>
-I'm currently looking at Golang and Rust, but maybe to be soon (other things are actually on going) !
 <br><br>
 All my projects have been done with git and my groups 42 Projects are pinned.
 <br><br>
@@ -18,71 +16,66 @@ Probably gonna move soon from github to something else (like gitlab maybe), but 
 
 ---
 
-# Devops Techs :
+# Techs
 
-<p>
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Docker-Logo.png" alt="Docker" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Kubernetes_logo.png" alt="Kubernetes" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Gitlab-Logo.svg" alt="Gitlab" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Argocd-Logo.png" alt="ArgoCD" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Grafana-Logo.svg" alt="Grafana" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Prometheus-Logo.png" alt="Prometheus" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Cadvisor-Logo.png" alt="Cadvisor" width="50px">
-    <br>
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Nginx-Logo.webp" alt="Nginx" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Caddy-Logo.jpg" alt="Caddy" width="60px">
-</p>
+<table>
+<tr>
+<td valign="top">
 
-# Scripting Techs :
+<table>
+<thead><tr><th colspan="2" align="center">DevOps Techs</th></tr></thead>
+<tbody>
+<tr><td><b>Containers & Orchestration</b></td><td>
+<img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Docker-Logo.png" alt="Docker" title="Docker" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Kubernetes_logo.png" alt="Kubernetes" title="Kubernetes" width="40px">
+</td></tr>
+<tr><td><b>CI/CD & GitOps</b></td><td>
+<img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Gitlab-Logo.svg" alt="Gitlab" title="Gitlab" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Argocd-Logo.png" alt="ArgoCD" title="ArgoCD" width="40px">
+</td></tr>
+<tr><td><b>Automation (IaC)</b></td><td>
+<img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Ansible-Logo.svg" alt="Ansible" title="Ansible" width="40px">
+</td></tr>
+<tr><td><b>Web servers & Proxy</b></td><td>
+<img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Nginx-Logo.webp" alt="Nginx" title="Nginx" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Caddy-Logo.jpg" alt="Caddy" title="Caddy" width="40px">
+</td></tr>
+<tr><td><b>Monitoring</b></td><td>
+<img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Grafana-Logo.svg" alt="Grafana" title="Grafana" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Prometheus-Logo.png" alt="Prometheus" title="Prometheus" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Cadvisor-Logo.png" alt="Cadvisor" title="Cadvisor" width="40px">
+</td></tr>
+<tr><td><b>Scripting & Tooling languages</b></td><td>
+<img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Bash_Logo.png" alt="Bash" title="Bash" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Python-Logo.png" alt="Python" title="Python" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Go-Logo.svg" alt="Golang" title="Golang" width="40px">
+</td></tr>
+<tr><td><b>Versioning</b></td><td>
+<img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/GitLogo.png" alt="Git" title="Git" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Github-Logo.png" alt="Github" title="Github" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Gitlab-Logo.svg" alt="Gitlab" title="Gitlab" width="40px">
+</td></tr>
+</tbody>
+</table>
 
-<p>
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Bash_Logo.png" alt="Bash" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Python-Logo.png" alt="Python" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/RubyLogo.webp" alt="Ruby" width="60px">
-</p>
+</td>
+<td valign="top">
 
-# Prog Techs :
+<table>
+<thead><tr><th colspan="2" align="center">Other Techs</th></tr></thead>
+<tbody>
+<tr><td><b>Programming</b></td><td>
+<img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/C_Logo.png" alt="C" title="C" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/C++Logo.png" alt="C++" title="C++" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/ASM-Logo.png" alt="ASM" title="ASM" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/typescript-logo.webp" alt="TypeScript" title="TypeScript" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Python-Logo.png" alt="Python" title="Python" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Go-Logo.svg" alt="Golang" title="Golang" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Rust-Logo.svg" alt="Rust" title="Rust" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/RubyLogo.webp" alt="Ruby" title="Ruby" width="40px">
+</td></tr>
+<tr><td><b>OS</b></td><td>
+<img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Linux-Logo.png" alt="Linux" title="Linux" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/ArchLinux-Logo.png" alt="ArchLinux" title="ArchLinux" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/DebianLogo.png" alt="Debian" title="Debian" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/CachyOS-Logo.png" alt="Cachy-OS" title="Cachy-OS" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Ubuntu-Logo.png" alt="Ubuntu" title="Ubuntu" width="40px">
+</td></tr>
+<tr><td><b>Desktop / WM</b></td><td>
+<img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Hyprland-Logo.png" alt="Hyprland" title="Hyprland" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Gnome-Logo.png" alt="Gnome" title="Gnome" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Cinnamon-Logo.png" alt="Cinnamon" title="Cinnamon" width="40px">
+</td></tr>
+<tr><td><b>Editors</b></td><td>
+<img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Vim-Logo.png" alt="Vim" title="Vim" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/VSCode-Logo.png" alt="VSCode" title="VSCode" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Zed_Editor_Logo.png" alt="Zed Editor" title="Zed Editor" width="40px">
+</td></tr>
+<tr><td><b>Versioning</b></td><td>
+<img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/GitLogo.png" alt="Git" title="Git" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Github-Logo.png" alt="Github" title="Github" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Gitlab-Logo.svg" alt="Gitlab" title="Gitlab" width="40px">
+</td></tr>
+<tr><td><b>Others (open-source)</b></td><td>
+<img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Caelestia-Logo.png" alt="Caelestia" title="Caelestia" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Godot-Logo.svg" alt="Godot" title="Godot" width="40px"> <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/ZenBrowserLogo.png" alt="Zen Browser" title="Zen Browser" width="40px">
+</td></tr>
+</tbody>
+</table>
 
-<p>
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/C_Logo.png" alt="C" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/C++Logo.png" alt="C++" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/ASM-Logo.png" alt="ASM" width="70px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/typescript-logo.webp" alt="TypeScript" width="60px">
-</p>
-
-# Environnement Techs :
-
-### Dev environnement : 
-<p>
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Linux-Logo.png" alt="Linux" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/ArchLinux-Logo.png" alt="ArchLinux" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/DebianLogo.png" alt="Debian" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/CachyOS-Logo.png" alt="Cachy-OS" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Ubuntu-Logo.png" alt="Ubuntu" width="60px">
-    <br>
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Hyprland-Logo.png" alt="Hyprland" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Gnome-Logo.png" alt="Gnome" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Cinnamon-Logo.png" alt="Cinnamon" width="60px">
-    <br>
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Vim-Logo.png" alt="Vim" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/VSCode-Logo.png" alt="VSCode" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Zed_Editor_Logo.png" alt="Zed Editor" width="60px">
-</p>
-
-### Versioning techs : 
-<p>
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/GitLogo.png" alt="Linux" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Github-Logo.png" alt="Gitlab" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Gitlab-Logo.svg" alt="Gitlab" width="60px">
-</p>
-
----
-
-## Others Open-Source Techs Used For Dev:
-<p>
-    <a href="https://github.com/caelestia-dots" title="Caelestia Dots">
-        <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Caelestia-Logo.png" alt="Caelestia" width="60px">
-    </a>
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Godot-Logo.svg" alt="Godot" width="60px">
-    <img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/ZenBrowserLogo.png" alt="Zen Browser" width="60px">
-</p>
+</td>
+</tr>
+</table>
