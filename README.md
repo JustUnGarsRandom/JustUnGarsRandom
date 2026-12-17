@@ -2,7 +2,7 @@
 
 I'm JustUnGarsRandom, student at 42 Le Havre, who's starting to learn about DevOps.
 <br>
-I've already done Kubernetes, Argo-CD, Gitlab, Dockerfile, docker-compose and Ansible, but I'm willing to do more !
+I've already done Kubernetes, Argo-CD, Gitlab, GitHub Actions, Dockerfile, docker-compose, Ansible and Terraform, but I'm willing to do more !
 <br><br>
 All my 42 Projects and Finished Personnal Projects are Open Sources (even if sometimes the code quality is from a learn based project) but I hope it can help.
 <br>
