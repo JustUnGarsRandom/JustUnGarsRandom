@@ -38,7 +38,7 @@ Probably gonna move soon from github to something else (like gitlab maybe), but 
 <a href="https://gitlab.com/qemu-project/qemu"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/QEMU-Logo.svg" alt="QEMU" title="QEMU" width="40px"></a> <a href="https://gitlab.com/libvirt/libvirt"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Libvirt-Logo.svg" alt="libvirt" title="libvirt" width="40px"></a>
 </td></tr>
 <tr><td><b>Security & Remote access</b></td><td>
-<a href="https://launchpad.net/ufw"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Ufw-Logo.svg" alt="ufw" title="ufw" width="40px"></a> <a href="https://github.com/openssh/openssh-portable"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/OpenSSH-Logo.svg" alt="OpenSSH" title="OpenSSH" width="40px"></a>
+<a href="https://github.com/openssh/openssh-portable"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/OpenSSH-Logo.png" alt="OpenSSH" title="OpenSSH" width="40px"></a>
 </td></tr>
 <tr><td><b>Web servers & Proxy</b></td><td>
 <a href="https://github.com/nginx/nginx"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Nginx-Logo.webp" alt="Nginx" title="Nginx" width="40px"></a> <a href="https://github.com/caddyserver/caddy"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Caddy-Logo.jpg" alt="Caddy" title="Caddy" width="40px"></a>
@@ -74,16 +74,10 @@ Probably gonna move soon from github to something else (like gitlab maybe), but 
 <a href="https://git.launchpad.net/ubuntu"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Ubuntu-Logo.png" alt="Ubuntu" title="Ubuntu" width="40px"></a>
 </td></tr>
 <tr><td><b>Bootloaders</b></td><td>
-<a href="https://github.com/limine-bootloader/limine"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Limine-Logo.png" alt="Limine" title="Limine" width="40px"></a> <a href="https://cgit.git.savannah.gnu.org/cgit/grub.git"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/GRUB-Logo.svg" alt="GRUB" title="GRUB" width="40px"></a> <a href="https://sourceforge.net/projects/refind"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/rEFInd-Logo.png" alt="rEFInd" title="rEFInd" width="40px"></a>
-</td></tr>
-<tr><td><b>Display Managers</b></td><td>
-<a href="https://github.com/sddm/sddm"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/SDDM-Logo.svg" alt="SDDM" title="SDDM" width="40px"></a> <a href="https://github.com/canonical/lightdm"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/LightDM-Logo.svg" alt="LightDM" title="LightDM" width="40px"></a>
+<a href="https://github.com/limine-bootloader/limine"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Limine-Logo.png" alt="Limine" title="Limine" width="40px"></a> <a href="https://cgit.git.savannah.gnu.org/cgit/grub.git"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/GRUB-Logo.png" alt="GRUB" title="GRUB" width="40px"></a> <a href="https://sourceforge.net/projects/refind"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/rEFInd-Logo.png" alt="rEFInd" title="rEFInd" width="40px"></a>
 </td></tr>
 <tr><td><b>Desktop & WM</b></td><td>
 <a href="https://github.com/hyprwm/Hyprland"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Hyprland-Logo.png" alt="Hyprland" title="Hyprland" width="40px"></a> <a href="https://gitlab.gnome.org/GNOME"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Gnome-Logo.png" alt="Gnome" title="Gnome" width="40px"></a> <a href="https://github.com/linuxmint/cinnamon"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Cinnamon-Logo.png" alt="Cinnamon" title="Cinnamon" width="40px"></a>
-</td></tr>
-<tr><td><b>Audio</b></td><td>
-<a href="https://gitlab.freedesktop.org/pipewire/pipewire"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Pipewire-Logo.svg" alt="Pipewire" title="Pipewire" width="40px"></a>
 </td></tr>
 <tr><td><b>Terminal & Shell</b></td><td>
 <a href="https://codeberg.org/dnkl/foot"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Foot-Logo.svg" alt="Foot" title="Foot" width="40px"></a> <a href="https://github.com/fish-shell/fish-shell"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Fish-Logo.svg" alt="Fish" title="Fish" width="40px"></a> <a href="https://github.com/ajeetdsouza/zoxide"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Zoxide-Logo.svg" alt="Zoxide" title="Zoxide" width="40px"></a> <a href="https://github.com/aristocratos/btop"><img src="https://github.com/JustUnGarsRandom/JustUnGarsRandom/raw/main/images/Btop-Logo.svg" alt="btop" title="btop" width="40px"></a>
